@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://mjy5gs7pnk6q"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_almyy"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"idel",
+"speed": 5.0
+}]
+
+[node name="slime" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_almyy")
+animation = &"idel"
+frame_progress = 0.26871166
